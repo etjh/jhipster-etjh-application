@@ -1,0 +1,19 @@
+{
+  "generator-jhipster": {
+    "applicationIndex": 2,
+    "applicationType": "microservice",
+    "authenticationType": "jwt",
+    "baseName": "isef",
+    "creationTimestamp": 1701787592750,
+    "entities": ["Expert"],
+    "jhipsterVersion": "9.5.0",
+    "jwtSecretKey": "MDFlZDY4NDFlNmMyM2FjMTI1M2E0NzE2MWQ0YjcwMTE2NjFkNGE2MWNkYzdiNGU0ZjA1ZTRlNDMzODg4NTZjNmI3YmYwMjU4ZTM0ZDBkNWNkZDZiMWMwMzI1ZGJjZGZiZTlmYjZhNGY4MzRjMWE2NDVkNGJiYTA4YTQyZjNjZTM=",
+    "languages": ["en"],
+    "lastLiquibaseTimestamp": 1701787652000,
+    "nativeLanguage": "en",
+    "packageName": "nl.etjh.isef",
+    "prodDatabaseType": "mysql",
+    "serverPort": 8082,
+    "skipClient": true
+  }
+}

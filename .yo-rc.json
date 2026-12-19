@@ -1,6 +1,7 @@
 {
   "generator-jhipster": {
     "applicationType": "monolith",
+    "appsFolders": ["swinkedIn", "swinkedIn1", "isef"],
     "authenticationType": "jwt",
     "baseName": "jhipsterEtjhApplication",
     "blueprints": [],
@@ -10,6 +11,7 @@
     "creationTimestamp": 1797663169067,
     "databaseType": "sql",
     "defaultCommand": "app",
+    "deploymentType": "none",
     "devDatabaseType": "h2Disk",
     "enableHibernateCache": true,
     "enableSwaggerCodegen": false,

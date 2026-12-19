@@ -1,0 +1,26 @@
+{
+  "swinkedInApp": {
+    "swinkedInContact": {
+      "home": {
+        "title": "Swinked In Contacts",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Swinked In Contact",
+        "createOrEditLabel": "Create or edit a Swinked In Contact",
+        "notFound": "No Swinked In Contacts found"
+      },
+      "created": "A new Swinked In Contact is created with identifier {{ param }}",
+      "updated": "A Swinked In Contact is updated with identifier {{ param }}",
+      "deleted": "A Swinked In Contact is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Swinked In Contact {{ id }}?"
+      },
+      "detail": {
+        "title": "Swinked In Contact"
+      },
+      "id": "ID",
+      "name": "Name",
+      "email": "Email",
+      "contactMoment": "Contact Moment"
+    }
+  }
+}

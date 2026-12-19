@@ -1,0 +1,16 @@
+{
+  "annotations": {
+    "changelogDate": "20231223162320"
+  },
+  "applications": ["swinkedIn", "isef"],
+  "databaseType": "sql",
+  "fields": [
+    {
+      "fieldName": "name",
+      "fieldType": "String"
+    }
+  ],
+  "name": "Expert",
+  "relationships": [],
+  "searchEngine": "no"
+}

@@ -1,0 +1,18 @@
+{
+  "annotations": {
+    "changelogDate": "20231205144732"
+  },
+  "applications": ["swinkedIn", "isef"],
+  "clientRootFolder": "isef",
+  "databaseType": "sql",
+  "fields": [
+    {
+      "fieldName": "name",
+      "fieldType": "String"
+    }
+  ],
+  "microserviceName": "isef",
+  "name": "Expert",
+  "relationships": [],
+  "searchEngine": "no"
+}

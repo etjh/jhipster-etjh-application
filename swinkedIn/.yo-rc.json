@@ -1,0 +1,21 @@
+{
+  "generator-jhipster": {
+    "applicationIndex": 0,
+    "applicationType": "gateway",
+    "authenticationType": "jwt",
+    "baseName": "swinkedIn",
+    "clientFramework": "react",
+    "creationTimestamp": 1703348420352,
+    "devServerPort": null,
+    "entities": ["SwinkedInContact", "ContactMoment", "Expert", "Domain"],
+    "jhipsterVersion": "9.5.0",
+    "jwtSecretKey": "MDQ2MTNlNTM4YWRkNzVjMTc4ZGM0OGY4YTQwNDFlNDYzZmUzNTg5Yjk5ZDg5NzNjNDQ5MWRkNGYzNzEyMDllMzY1OTgxZWFlOTdhZDdmNmE5YTdiNzQwMTQ3OGU3NGNjNzY0NTEyYTFhYTU3NjkzZDNiOGI2NTdmM2I3NTNjNDY=",
+    "languages": ["en"],
+    "lastLiquibaseTimestamp": 1703348660000,
+    "nativeLanguage": "en",
+    "packageName": "nl.etjh.swinkedin",
+    "prodDatabaseType": "mysql",
+    "reactive": true,
+    "serverPort": 8080
+  }
+}

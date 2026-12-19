@@ -1,0 +1,19 @@
+{
+  "generator-jhipster": {
+    "applicationIndex": 1,
+    "applicationType": "microservice",
+    "authenticationType": "jwt",
+    "baseName": "swinkedIn1",
+    "creationTimestamp": 1703602716730,
+    "entities": ["SwinkedInContact", "ContactMoment"],
+    "jhipsterVersion": "9.5.0",
+    "jwtSecretKey": "YWFkZTNjYjk0YWVmYjc0NTkzNzhlZmMwOTgxNDhiNzQyNmZjM2RlN2VkN2I1OThmZDQzM2EyMjEzMjY1Mjg2YzMwYWExN2U3MWFkOTU4YWQ4MGNiZjg2OTQyODYzOTEzZmYyYTVhYzk5MzVlYzVhNTZhMjU1ZmM0YWY0ZWJlNzI=",
+    "languages": ["en"],
+    "lastLiquibaseTimestamp": 1703602836000,
+    "nativeLanguage": "en",
+    "packageName": "nl.etjh.swinkedin",
+    "prodDatabaseType": "mysql",
+    "serverPort": 8081,
+    "skipClient": true
+  }
+}

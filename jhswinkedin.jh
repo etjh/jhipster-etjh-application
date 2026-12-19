@@ -1,0 +1,57 @@
+
+application {
+  config {
+    baseName swinkedIn,
+    applicationType gateway,
+    packageName nl.etjh.swinkedin,
+    authenticationType jwt,
+    prodDatabaseType mysql,
+    clientFramework react
+  }
+  entities *
+}
+
+application {
+  config {
+    baseName swinkedIn1,
+    applicationType microservice,
+    packageName nl.etjh.swinkedin,
+    authenticationType jwt,
+    prodDatabaseType mysql,
+  }
+  entities SwinkedInContact, ContactMoment
+}
+
+application {
+  config {
+    baseName isef,
+    applicationType microservice,
+    packageName nl.etjh.isef,
+    authenticationType jwt,
+    prodDatabaseType mysql,
+  }
+  entities Expert
+}
+
+entity SwinkedInContact {
+	name String
+    email String
+}
+
+entity ContactMoment {
+	moment LocalDate
+    description String
+}
+
+entity Expert {
+	name String
+}
+
+entity Domain {
+	name String
+}
+
+relationship OneToMany {
+  SwinkedInContact to ContactMoment
+}
+    
