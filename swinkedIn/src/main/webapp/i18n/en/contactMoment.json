@@ -1,0 +1,26 @@
+{
+  "swinkedInApp": {
+    "contactMoment": {
+      "home": {
+        "title": "Contact Moments",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Contact Moment",
+        "createOrEditLabel": "Create or edit a Contact Moment",
+        "notFound": "No Contact Moments found"
+      },
+      "created": "A new Contact Moment is created with identifier {{ param }}",
+      "updated": "A Contact Moment is updated with identifier {{ param }}",
+      "deleted": "A Contact Moment is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Contact Moment {{ id }}?"
+      },
+      "detail": {
+        "title": "Contact Moment"
+      },
+      "id": "ID",
+      "moment": "Moment",
+      "description": "Description",
+      "swinkedInContact": "Swinked In Contact"
+    }
+  }
+}

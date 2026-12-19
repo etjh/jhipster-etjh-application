@@ -1,0 +1,28 @@
+{
+  "annotations": {
+    "changelogDate": "20231223162220"
+  },
+  "applications": ["swinkedIn", "swinkedIn1"],
+  "databaseType": "sql",
+  "fields": [
+    {
+      "fieldName": "moment",
+      "fieldType": "LocalDate"
+    },
+    {
+      "fieldName": "description",
+      "fieldType": "String"
+    }
+  ],
+  "name": "ContactMoment",
+  "relationships": [
+    {
+      "otherEntityName": "swinkedInContact",
+      "otherEntityRelationshipName": "contactMoment",
+      "relationshipName": "swinkedInContact",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "searchEngine": "no"
+}

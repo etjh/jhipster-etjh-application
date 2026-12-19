@@ -1,0 +1,24 @@
+package nl.etjh.swinkedin.config;
+
+import org.slf4j.LoggerFactory;
+import org.springframework.boot.test.context.TestConfiguration;
+import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
+import org.springframework.context.annotation.Bean;
+import org.testcontainers.containers.output.Slf4jLogConsumer;
+import org.testcontainers.mysql.MySQLContainer;
+
+@TestConfiguration(proxyBeanMethods = false)
+public class DatabaseTestcontainer {
+
+    private static final MySQLContainer DATABASE_CONTAINER = new MySQLContainer("mysql:26.10.0")
+        .withDatabaseName("swinkedIn1")
+        .withConfigurationOverride("conf/mysql")
+        .withLogConsumer(new Slf4jLogConsumer(LoggerFactory.getLogger(DatabaseTestcontainer.class)))
+        .withReuse(true);
+
+    @Bean
+    @ServiceConnection
+    MySQLContainer databaseContainer() {
+        return DATABASE_CONTAINER;
+    }
+}
